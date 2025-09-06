@@ -6,38 +6,18 @@ public class Main {
         System.out.println("Введите номер задания: (1-10)");
         String numberTask = sc.nextLine();
 
-        if (numberTask.equals("1")) {
-            firstTask();
-        }
-        else if (numberTask.equals("2")) {
-            secondTask();
-        }
-        else if (numberTask.equals("3")) {
-            thirdTask();
-        }
-        else if (numberTask.equals("4")) {
-            fourthTask();
-        }
-        else if (numberTask.equals("5")) {
-            fifthTask();
-        }
-        else if (numberTask.equals("6")) {
-            sixthTask();
-        }
-        else if (numberTask.equals("7")) {
-            seventhTask();
-        }
-        else if (numberTask.equals("8")) {
-            eighthTask();
-        }
-        else if (numberTask.equals("9")) {
-            ninthTask();
-        }
-        else if (numberTask.equals("10")) {
-            tenthTask();
-        }
-        else {
-            System.out.println("Такого задания нет.");
+        switch (numberTask) {
+            case "1" -> firstTask();
+            case "2" -> secondTask();
+            case "3" -> thirdTask();
+            case "4" -> fourthTask();
+            case "5" -> fifthTask();
+            case "6" -> sixthTask();
+            case "7" -> seventhTask();
+            case "8" -> eighthTask();
+            case "9" -> ninthTask();
+            case "10" -> tenthTask();
+            default -> System.out.println("Такого задания нет.");
         }
     }
 
